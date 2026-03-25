@@ -1,0 +1,1 @@
+# indinoor-inventory
